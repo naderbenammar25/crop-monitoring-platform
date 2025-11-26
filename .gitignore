@@ -1,0 +1,20 @@
+# Django
+*.pyc
+__pycache__/
+*.sqlite3
+*.log
+.env
+db.sqlite3
+
+# Virtual Environment
+.vscode/
+.venv/
+venv/
+Pipfile.lock
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
